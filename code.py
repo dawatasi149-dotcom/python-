@@ -17,8 +17,8 @@
 #     print("You got D+")
 # else:
 #     print("You are fail in exam ")
-print("hello world in the begining of the a")
-print("hello")
+# print("hello world in the begining of the a")
+# print("hello")
 #learning list in python in day 2
 # marks = [1,2,3,4,5]
 # print(marks[2])
@@ -42,11 +42,63 @@ print("hello")
 
 #WAP to input the three movie form user and arrange them in a list 
 # movie = str(input("enter your favurate movie "))
-movie1=str(input("enter you favurate movie "))
-movie2=str(input("enter yuour second best movie "))
-movie3=str(input("enter your third best movie "))
-list=[]
-list.append(movie1)
-list.append(movie2)
-list.append(movie3)
-print(list)
+# movie1=str(input("enter you favurate movie "))
+# movie2=str(input("enter yuour second best movie "))
+# movie3=str(input("enter your third best movie "))
+# list=[]
+# list.append(movie1)
+# list.append(movie2)
+# list.append(movie3)
+# print(list)
+
+#lrarnig Dictionary and set in python 
+# dict={
+# "name":"dawa",
+# "age": 21,
+# "subject":"ICT",
+# "Gender":"male",
+# "marks":{
+#     "math":30,
+#     "che":56,
+#     "phy":56
+# }
+# }
+# print((dict).items())
+
+
+# WAP i python to store following meanings in a python disctionary 
+#. table :"a piece of furniture ",list of face and figure 
+#. cat :"a small animal "
+# disctionary ={
+#     "cat":"a small animal ",
+#     "table":["a piece of furniture ","list of face and figure "]
+# }
+# print(disctionary)
+
+# you are a given a list of subject for student .assume one classroom is requre for 1 subject .how many 
+#classrooms are needed by a student
+#python java c++
+# subject={"python","java","c++","python","javascript","java","python","java","c++","c"}
+# print(len(subject))
+
+
+#WAP to enter marks of 3 subjects from the user and store them in a dictionary. Start with an empty dictionary & add one by one. Use subject name as key & marks as value.
+# marks ={}
+# x=float(input("Enter your maths marks "))
+# y=float(input("Enter your chemistry marks "))
+# z=float(input("Enter your physics marks"))
+
+# marks.update({"math":x})
+# marks.update({"chemistry":y})
+# marks.update({"physics":z})
+# print(marks.items())
+
+#Figure out a way to store 9 & 9.0 as separate values in the set.
+#(You can take help of built-in data types)
+value={9,"9.0"}
+print(value)
+number={
+    ("float",9.0),
+    ("int",9)
+}
+print(number)
