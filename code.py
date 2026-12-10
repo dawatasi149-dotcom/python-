@@ -94,11 +94,82 @@
 # print(marks.items())
 
 #Figure out a way to store 9 & 9.0 as separate values in the set.
-#(You can take help of built-in data types)
-value={9,"9.0"}
-print(value)
-number={
-    ("float",9.0),
-    ("int",9)
-}
-print(number)
+# #(You can take help of built-in data types)
+# value={9,"9.0"}
+# print(value)
+# number={
+#     ("float",9.0),
+#     ("int",9)
+# }
+# print(number)
+#learning loops in python 
+# i= 1
+# while i<=100 :
+#     print("hello world ",i)
+#     i+=1
+
+#Print numbers from 1 to 100.
+# i=1
+# # while i<=100:
+#     print(i)
+#     i+=1
+    #Print the multiplication table of a number n
+
+# n=int(input("enter the number"))
+# i=1
+# while i<=10:
+#     print(i*n)
+#     i+=1
+#Print the elements of the following list using a loop:
+#[1, 4, 9, 16, 25, 36, 49, 64, 81,100]
+# lis=[1,4,9,16,25,36,49,64,81,100]
+# i=0
+# while i<len(lis):
+#     print(lis[i])
+    # i+=1
+    #Search for a number x in this tuple using loop:
+    #[1, 4, 9, 16, 25, 36, 49, 64, 81,100]
+
+# top=(1, 4, 9, 16, 25, 36, 49, 64, 81,100)
+# x=int(input("enter a number you want to search in touple "))
+# i=0
+# while i < len(top):
+#     if(top[i]==x):
+#         print("found at ",i+1)
+#     i+=1
+
+#Print the elements of the following list using a loop:
+#[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
+# lis=[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
+# for num in lis:
+#   print(num)
+
+#Search for a number x in this tuple using loop:
+# [1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
+# top=(1, 4, 9, 16, 25, 36, 49, 64, 81, 100)
+# x=25
+# idx=1
+# for num in top:
+#     if(num==25):
+#         print("found ",idx)
+#     idx+=1
+
+# for i in range(10):
+#     print("hello world")
+
+#WAP to find the sum of first n numbers. (using while)
+# n=int(input("Enter a number :"))
+# i=1
+# sum=0
+# while i<=n:
+#     sum+=i
+#     i+=1
+# print(sum)
+
+#WAP to find the factorial of first n numbers. (using for)
+n=int(input("Enter a number to find factorial :"))
+i=1
+for num in range(1,n+1):
+    i=i*num
+
+print(i)
