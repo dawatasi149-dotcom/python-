@@ -167,9 +167,47 @@
 # print(sum)
 
 #WAP to find the factorial of first n numbers. (using for)
-n=int(input("Enter a number to find factorial :"))
-i=1
-for num in range(1,n+1):
-    i=i*num
+# n=int(input("Enter a number to find factorial :"))
+# i=1
+# for num in range(1,n+1):
+#     i=i*num
 
-print(i)
+# print(i)
+ 
+
+#learniung function in python 
+
+# def cal_sum(a,b):
+#     sum=a+b
+#     return sum
+# sum=cal_sum(1,2)
+# print(sum)
+
+# def ava():
+#     a=int(input("enter a number "))
+#     b=int(input("Enter a number "))
+#     c=int(input("enter a number "))
+#     avg=(a+b+c)/3
+#     return avg
+# avg=ava()
+# print("avarage of the number is ",avg)
+#WAF to print the length of a list. (list is the parameter)
+# lis=["kathmandu","charikot","makwanpur","Biratnagar"]
+# def city_len(list):
+#     print(len(lis)) 
+
+# city_len(lis)
+#WAF to print the elements of a list in a single line. (list is the parameter)
+# city=["kathmandu","pokhara","narayani","biratnagar","bardibas"]
+# def print_city(list):
+#     for items in list:
+#         print(items,end="")
+        
+# print_city(city)
+def show(n):
+    if(n==0):
+        return 
+    print(n)
+    show(n-1)
+
+show(5)
