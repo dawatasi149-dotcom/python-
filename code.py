@@ -204,10 +204,19 @@
 #         print(items,end="")
         
 # print_city(city)
-def show(n):
-    if(n==0):
-        return 
-    print(n)
-    show(n-1)
+#learned recursion and function in python 
+# print("hello world ")
+# def show(n):
+#     if(n==0):
+#         return 
+#     print(n)
+#     show(n-1)
 
-show(5)
+# show(5)
+
+def cal_area(a,b):
+    area = a*b
+    print(area)
+    return area
+
+cal_area(2,3)
