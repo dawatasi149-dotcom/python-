@@ -223,6 +223,40 @@
 
 #learning file io in python 
 
-f = open("data.txt","r")
-data=f.read()
-print(data)
+
+# import os 
+# f= open("sample.txt","w")
+# data=f.write(" ")
+# print(data)
+# f.close()
+
+
+# Create a new file "practice.txt" using python. Add the following data in it:
+# Hi everyone
+# we are learning File I/0
+# using Java.
+# I like programming in Javword ="learning"
+def find_str():
+ word=str(input("enter a string :"))
+ with open("practice.txt","r") as f:
+    data= f.read()
+    if(word in data):
+        print("found")
+    else:
+        print("not found")
+
+find_str()
+
+def check_line():
+   word=str(input("Enter a string :"))
+   data=True
+   line_no=1
+   with open("practice.txt","r") as f:
+      while data:
+         data=f.readline()
+         if(word in data):
+            print(line_no)
+            return 
+         line_no+=1
+
+check_line()
