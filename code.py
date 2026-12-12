@@ -214,9 +214,15 @@
 
 # show(5)
 
-def cal_area(a,b):
-    area = a*b
-    print(area)
-    return area
+# def cal_area(a,b):
+#     area = a*b
+#     print(area)
+#     return area
 
-cal_area(2,3)
+# cal_area(2,3)
+
+#learning file io in python 
+
+f = open("data.txt","r")
+data=f.read()
+print(data)
